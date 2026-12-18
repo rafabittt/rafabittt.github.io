@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rafabittt.github.io/sitemap.xml
+Sitemap: https://rafabittt.github.io/legroom/sitemap.xml
+Sitemap: https://rafabittt.github.io/tectec/sitemap.xml
+Sitemap: https://rafabittt.github.io/swipeless/sitemap.xml
+Sitemap: https://rafabittt.github.io/retake/sitemap.xml
+Sitemap: https://rafabittt.github.io/tabview/sitemap.xml
+Sitemap: https://rafabittt.github.io/macsenses/sitemap.xml
