@@ -8,3 +8,4 @@ Sitemap: https://rafabittt.github.io/swipeless/sitemap.xml
 Sitemap: https://rafabittt.github.io/retake/sitemap.xml
 Sitemap: https://rafabittt.github.io/tabview/sitemap.xml
 Sitemap: https://rafabittt.github.io/macsenses/sitemap.xml
+Sitemap: https://rafabittt.github.io/lilbuddy/sitemap.xml
