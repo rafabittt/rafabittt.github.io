@@ -28,4 +28,5 @@
 ## About
 
 - [About and contact](https://rafabittt.github.io/about/): who makes the apps; contact through GitHub issues.
+- [Contact](https://rafabittt.github.io/contact/): report bugs and ideas through each app's GitHub issues.
 - [Privacy](https://rafabittt.github.io/privacy/): no analytics, no accounts, no cookies on the sites.
