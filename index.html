@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>rafabittt apps: free, open-source Mac apps by Rafael Bittencourt</title>
 <meta name="description" content="Legroom, TecTec, Swipeless, Retake, TabView, MacSenses and LilBuddy: free, open-source macOS apps by Rafael Bittencourt, a solo developer from Brazil.">
+<meta name="theme-color" content="#17a9c0">
 <link rel="canonical" href="https://rafabitt.com.br/">
 <link rel="alternate" type="text/plain" title="llms.txt" href="https://rafabitt.com.br/llms.txt">
 <meta property="og:type" content="website">
@@ -20,26 +21,275 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
-<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/home/home.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="/assets/home/home.js"></script>
+<link rel="modulepreload" href="/assets/home/core.js">
+<link rel="modulepreload" href="/assets/home/buddy.js">
+<link rel="modulepreload" href="/assets/home/knock.js">
+<link rel="modulepreload" href="/assets/home/headline.js">
+<link rel="modulepreload" href="/assets/home/dock.js">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Person", "@id": "https://rafabitt.com.br/#person", "name": "Rafael Bittencourt", "alternateName": "rafabittt", "url": "https://rafabitt.com.br/", "sameAs": ["https://github.com/rafabittt", "https://x.com/rafabitttt"], "jobTitle": "Independent Mac app developer", "knowsAbout": ["macOS", "Mac apps", "Swift", "open-source software", "disk cleanup", "mechanical keyboard sounds", "iPhone Home Screen layout", "video review", "Dock window previews", "MacBook sensors", "MacBook notch"]}, {"@context": "https://schema.org", "@type": "ItemList", "name": "rafabittt apps: free open-source Mac apps by Rafael Bittencourt", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Legroom", "description": "Free, open-source Mac cleaner: see what fills your disk, clean caches safely and fully uninstall apps. Everything goes to the Trash. No subscription, no telemetry.", "url": "https://rafabitt.com.br/legroom/", "operatingSystem": "macOS 14 or later", "applicationCategory": "UtilitiesApplication", "downloadUrl": "https://github.com/rafabittt/legroom/releases/latest", "license": "https://opensource.org/licenses/MIT", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://rafabitt.com.br/#person"}, "codeRepository": "https://github.com/rafabittt/legroom"}}, {"@type": "ListItem", "position": 2, "item": {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TecTec", "description": "Free mechanical-keyboard sounds for the Mac: 13 recorded switches, spatial sound following the Brazilian ABNT2 layout. Open source, a free alternative to Klack.", "url": "https://rafabitt.com.br/tectec/", "operatingSystem": "macOS 13 or later", "applicationCategory": "UtilitiesApplication", "downloadUrl": "https://github.com/rafabittt/tectec/releases/latest", "license": "https://opensource.org/licenses/MIT", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://rafabitt.com.br/#person"}, "codeRepository": "https://github.com/rafabittt/tectec"}}, {"@type": "ListItem", "position": 3, "item": {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Swipeless", "description": "Free, open-source Mac app to arrange the iPhone Home Screen on a big screen, see how many swipes you save and send the layout over the USB cable.", "url": "https://rafabitt.com.br/swipeless/", "operatingSystem": "macOS (Apple silicon)", "applicationCategory": "UtilitiesApplication", "downloadUrl": "https://github.com/rafabittt/swipeless/releases/latest", "license": "https://opensource.org/licenses/MIT", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://rafabitt.com.br/#person"}, "codeRepository": "https://github.com/rafabittt/swipeless"}}, {"@type": "ListItem", "position": 4, "item": {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Retake", "description": "Free, open-source video review: your client marks the exact frame from one link; your AI agent reads the note, fixes the video and replies.", "url": "https://rafabitt.com.br/retake/", "operatingSystem": "macOS, Linux", "applicationCategory": "MultimediaApplication", "downloadUrl": "https://pypi.org/project/retake-review/", "license": "https://opensource.org/licenses/MIT", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://rafabitt.com.br/#person"}, "codeRepository": "https://github.com/rafabittt/retake"}}, {"@type": "ListItem", "position": 5, "item": {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TabView", "description": "Free, open-source Mac app: hover an app in the Dock to see a preview of each of its windows, then click one to jump to it.", "url": "https://rafabitt.com.br/tabview/", "operatingSystem": "macOS 14 or later", "applicationCategory": "UtilitiesApplication", "downloadUrl": "https://github.com/rafabittt/tabview/releases/latest/download/TabView.dmg", "license": "https://opensource.org/licenses/MIT", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://rafabitt.com.br/#person"}, "codeRepository": "https://github.com/rafabittt/tabview"}}, {"@type": "ListItem", "position": 6, "item": {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MacSenses", "description": "Free, open-source menu bar app for Apple Silicon MacBooks: tap the body or the screen, or slide along a trackpad edge, to run shortcuts.", "url": "https://rafabitt.com.br/macsenses/", "operatingSystem": "macOS 14 or later", "applicationCategory": "UtilitiesApplication", "downloadUrl": "https://github.com/rafabittt/macsenses/releases/latest/download/MacSenses.dmg", "license": "https://opensource.org/licenses/MIT", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://rafabitt.com.br/#person"}, "codeRepository": "https://github.com/rafabittt/macsenses"}}, {"@type": "ListItem", "position": 7, "item": {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "LilBuddy", "description": "Free, open-source app for MacBooks with a notch: a tiny pixel pet walks around the notch while you work, and hides itself while the Mac is busy.", "url": "https://rafabitt.com.br/lilbuddy/", "operatingSystem": "macOS 13 or later (Apple silicon)", "applicationCategory": "UtilitiesApplication", "downloadUrl": "https://github.com/rafabittt/lilbuddy/releases/latest/download/LilBuddy.dmg", "license": "https://opensource.org/licenses/MIT", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://rafabitt.com.br/#person"}, "codeRepository": "https://github.com/rafabittt/lilbuddy"}}], "keywords": "rafabittt apps, free Mac apps, open-source Mac apps, macOS, Legroom, TecTec, Swipeless, Retake, TabView, MacSenses, LilBuddy"}]</script>
 </head>
-<body>
-<header><nav><a href="/" aria-current="page">Apps</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="https://github.com/rafabittt">GitHub</a></nav></header>
+<body data-scene="top">
+<a class="skip" href="#lilbuddy">Skip to the apps</a>
+
+<header class="menubar">
+  <nav class="menubar__links" aria-label="Site">
+    <a class="menubar__brand" href="/" aria-current="page" translate="no">rafabittt</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="https://github.com/rafabittt">GitHub</a>
+  </nav>
+  <div class="menubar__switches" hidden>
+    <button type="button" class="switch" role="switch" aria-checked="false" data-switch="sound"><span>Sound</span><i></i></button>
+    <button type="button" class="switch" role="switch" aria-checked="true" data-switch="motion"><span>Motion</span><i></i></button>
+    <button type="button" class="switch" role="switch" aria-checked="true" data-switch="lights"><span>Lights</span><i></i></button>
+  </div>
+</header>
+<div class="notch" id="notch"><p id="say" role="status"></p></div>
+
 <main>
-<h1>Free, open-source Mac apps by Rafael Bittencourt</h1>
-<p>Seven small apps for macOS, each free, MIT-licensed and built in the open on GitHub. Most run fully on your Mac with no account and no analytics. Mac downloads are signed with a Developer ID and notarized.</p>
-<ul class="grid">
-<li class="card"><img class="icon" src="/assets/icons/legroom.webp" alt="" width="64" height="64"><h2><a href="/legroom/">Legroom</a></h2><p>Free, open-source Mac cleaner: see what fills your disk, clean caches safely and fully uninstall apps. Everything goes to the Trash. No subscription, no telemetry.</p><p class="meta">macOS 14 or later · <a href="https://github.com/rafabittt/legroom">source</a></p></li>
-<li class="card"><img class="icon" src="/assets/icons/tectec.webp" alt="" width="64" height="64"><h2><a href="/tectec/">TecTec</a></h2><p>Free mechanical-keyboard sounds for the Mac: 13 recorded switches, spatial sound following the Brazilian ABNT2 layout. Open source, a free alternative to Klack.</p><p class="meta">macOS 13 or later · <a href="https://github.com/rafabittt/tectec">source</a></p></li>
-<li class="card"><img class="icon" src="/assets/icons/swipeless.webp" alt="" width="64" height="64"><h2><a href="/swipeless/">Swipeless</a></h2><p>Free, open-source Mac app to arrange the iPhone Home Screen on a big screen, see how many swipes you save and send the layout over the USB cable.</p><p class="meta">macOS (Apple silicon) · <a href="https://github.com/rafabittt/swipeless">source</a></p></li>
-<li class="card"><img class="icon" src="/assets/icons/retake.svg" alt="" width="64" height="64"><h2><a href="/retake/">Retake</a></h2><p>Free, open-source video review: your client marks the exact frame from one link; your AI agent reads the note, fixes the video and replies.</p><p class="meta">macOS, Linux · <a href="https://github.com/rafabittt/retake">source</a></p></li>
-<li class="card"><img class="icon" src="/assets/icons/tabview.webp" alt="" width="64" height="64"><h2><a href="/tabview/">TabView</a></h2><p>Free, open-source Mac app: hover an app in the Dock to see a preview of each of its windows, then click one to jump to it.</p><p class="meta">macOS 14 or later · <a href="https://github.com/rafabittt/tabview">source</a></p></li>
-<li class="card"><img class="icon" src="/assets/icons/macsenses.webp" alt="" width="64" height="64"><h2><a href="/macsenses/">MacSenses</a></h2><p>Free, open-source menu bar app for Apple Silicon MacBooks: tap the body or the screen, or slide along a trackpad edge, to run shortcuts.</p><p class="meta">macOS 14 or later · <a href="https://github.com/rafabittt/macsenses">source</a></p></li>
-<li class="card"><img class="icon" src="/assets/icons/lilbuddy.webp" alt="" width="64" height="64"><h2><a href="/lilbuddy/">LilBuddy</a></h2><p>Free, open-source app for MacBooks with a notch: a tiny pixel pet walks around the notch while you work, and hides itself while the Mac is busy.</p><p class="meta">macOS 13 or later · <a href="https://github.com/rafabittt/lilbuddy">source</a></p></li>
-</ul>
+
+<!-- 1. First screen: the headline is a keyboard and the buddy walks on it -->
+<section class="scene hero" id="top" data-scene="top">
+  <i id="top-mark" aria-hidden="true"></i>
+  <h1 class="headline" id="headline">Free, <br class="narrow">open-<br class="wide">source <br class="narrow">apps <br class="wide">for <br class="narrow">your Mac</h1>
+  <div class="hero__foot">
+    <p class="lede">Seven apps by Rafael Bittencourt, a solo developer from Brazil. <span class="live">This page acts like a Mac with all of them installed: <span class="mouse">type something, knock on it, or point at the Dock.</span><span class="touch">knock anywhere, pet the cat, or tap an app in the Dock.</span></span></p>
+    <p class="actions"><a class="btn" href="#all">See all seven apps</a> <a class="link" href="https://github.com/rafabittt">Read the code on GitHub</a></p>
+  </div>
+</section>
+
+<!-- 2. LilBuddy -->
+<section class="scene lilbuddy" id="lilbuddy" data-scene="lilbuddy">
+  <div class="bignotch" id="bignotch">
+    <h2><span translate="no">LilBuddy</span> walks around your notch</h2>
+    <p>A pixel-art pet for MacBooks with a notch. It goes down one side, across the bottom and up the other, and hides while your Mac is busy.</p>
+    <p class="actions"><a class="btn" href="/lilbuddy/">Get LilBuddy</a> <a class="link" href="https://github.com/rafabittt/lilbuddy">LilBuddy source code</a></p>
+    <p class="needs">macOS 13 or later, Apple silicon. Menu in Brazilian Portuguese for now.</p>
+  </div>
+  <fieldset class="pick">
+    <legend>Pick who walks with you on this page</legend>
+    <label><input type="radio" name="buddy" value="cat" checked><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAMCAYAAAC0qUeeAAAASklEQVR42mNgAAIpccX/IMyABWDIgTj/52VjaMAqDhOEScAwshiGQnwYrAGbYnRTqaeYJGfgVEyMJzHiADnI0DHOmIJJ4lVMDAAA1l3axdafJNAAAAAASUVORK5CYII=" width="11" height="12" alt=""><span>Cat</span></label>
+    <label><input type="radio" name="buddy" value="robot"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAMCAYAAAC0qUeeAAAARklEQVR42mNgwAL+x4T/ZyAWSIkr/scrSQjDFbau/UAQgzXAFOMzFavi4q//wRimCManzGSi3EyMJzGCkmCw4VKMjU8yAABrbLW9PKnoKAAAAABJRU5ErkJggg==" width="11" height="12" alt=""><span>Robot</span></label>
+    <label><input type="radio" name="buddy" value="frog"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAMCAYAAAC0qUeeAAAAWUlEQVR42mNgAAIpccX/MMyABDDEQQwQQKZxioOI7OOJcIxsGro4hmJcmDLF/3vmYSiCiWEoRnYvurtRFN/+NAUnhiuGBRM+xejhz4DNCdgiCmts4VVMDAAAohfierZrsCkAAAAASUVORK5CYII=" width="11" height="12" alt=""><span>Frog</span></label>
+  </fieldset>
+</section>
+
+<!-- 3. TabView -->
+<section class="scene tabview" id="tabview" data-scene="tabview">
+  <div class="copy">
+    <h2><span translate="no">TabView</span> shows every window before you click</h2>
+    <p>Point at an app in the Dock and a small picture of each of its windows appears. Click one and that exact window comes to the front.</p>
+    <p class="actions"><a class="btn" href="/tabview/">Get TabView</a> <a class="link" href="https://github.com/rafabittt/tabview">TabView source code</a></p>
+    <p class="needs">macOS 14 or later, Apple silicon and Intel.</p>
+  </div>
+  <div class="desk" id="desk">
+    <div class="desk__pile" aria-hidden="true">
+      <div class="win" data-app="notes" style="--x:24;--y:22;--w:46;--h:58"><div class="win__bar"><i></i><i></i><i></i><b>Cat names</b></div><ul class="win__list"><li>Pixel</li><li>Paçoca</li><li>Bit</li><li>Farofa</li><li>Feijão</li></ul></div>
+      <div class="win" data-app="notes" style="--x:2;--y:6;--w:44;--h:56"><div class="win__bar"><i></i><i></i><i></i><b>Groceries</b></div><ul class="win__list"><li>Rice</li><li>Beans</li><li>Coffee</li><li>Cat food</li></ul></div>
+      <div class="win win--draw" data-app="browser" style="--x:50;--y:2;--w:48;--h:62"><div class="win__bar"><i></i><i></i><i></i><b>Draw a cat</b></div><div class="win__grid"></div></div>
+      <div class="win win--songs" data-app="music" style="--x:40;--y:40;--w:52;--h:52"><div class="win__bar"><i></i><i></i><i></i><b>Walking songs</b></div><div class="win__wave"></div></div>
+      <div class="win win--dark" data-app="browser" style="--x:12;--y:18;--w:62;--h:66"><div class="win__bar"><i></i><i></i><i></i><b>Bus times</b></div><ul class="win__list win__list--times"><li>Centro <span>08:12</span></li><li>Pinheiros <span>08:19</span></li><li>Lapa <span>08:27</span></li><li>Centro <span>08:32</span></li></ul></div>
+    </div>
+    <p class="hint" id="desk-hint">There is a list of cat names under this pile. <span class="mouse">Point at</span><span class="touch">Tap</span> the notebook to find it.</p>
+    <div class="desk__dock" id="desk-dock">
+      <div class="desk__item"><button type="button" data-app="notes" aria-expanded="false"><span class="gicon gicon--notes"></span><span class="sr">Notebook, 2 windows</span></button></div>
+      <div class="desk__item"><button type="button" data-app="browser" aria-expanded="false"><span class="gicon gicon--browser"></span><span class="sr">Browser, 2 windows</span></button></div>
+      <div class="desk__item"><button type="button" data-app="music" aria-expanded="false"><span class="gicon gicon--music"></span><span class="sr">Music, 1 window</span></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. TecTec -->
+<section class="scene tectec" id="tectec" data-scene="tectec">
+  <div class="copy">
+    <h2><span translate="no">TecTec</span> gives every key a sound</h2>
+    <div class="tectec__side">
+      <p>Recordings of 13 mechanical switches play as you type. The sound comes from where the key sits on the Brazilian ABNT2 layout: Q on the left, Ç on the right.</p>
+      <p class="actions"><a class="btn" href="/tectec/en/">Get TecTec</a> <a class="link" href="https://github.com/rafabittt/tectec">TecTec source code</a></p>
+      <p class="needs">macOS 13 or later, Apple silicon and Intel.</p>
+    </div>
+  </div>
+  <div class="typed" id="typed" aria-hidden="true"></div>
+  <div class="tectec__bar">
+    <p class="hint"><span class="mouse">Type on your keyboard, or press the keys here.</span><span class="touch">Press the keys, or slide across them.</span></p>
+    <button type="button" class="btn btn--sound" data-turn="sound">Turn the sound on</button>
+    <fieldset class="tabs" id="switches">
+      <legend class="sr">Switch</legend>
+      <label><input type="radio" autocomplete="off" name="switch" value="cream" checked><span>NovelKeys Cream</span></label>
+      <label><input type="radio" autocomplete="off" name="switch" value="holypanda"><span>Holy Panda</span></label>
+      <label><input type="radio" autocomplete="off" name="switch" value="mxblue"><span>Cherry MX Blue</span></label>
+    </fieldset>
+  </div>
+  <div class="keys" id="keys" aria-hidden="true"></div>
+</section>
+
+<!-- 5. Legroom -->
+<section class="scene legroom" id="legroom" data-scene="legroom">
+  <div class="disk" id="disk">
+    <div class="copy">
+      <h2 id="squeeze"><span>Legroom </span><span>finds what </span><span>fills your </span><span>disk</span></h2>
+      <div class="legroom__side">
+        <p>See what takes up space, clean caches safely and uninstall apps completely. Everything goes to the Trash, so you can put it back.</p>
+        <p class="actions"><a class="btn" href="/legroom/">Get Legroom</a> <a class="link" href="https://github.com/rafabittt/legroom">Legroom source code</a></p>
+        <p class="needs">macOS 14 or later, Apple silicon and Intel.</p>
+      </div>
+    </div>
+    <div class="map" id="map" role="group" aria-label="The files of this page"></div>
+    <div class="disk__bar">
+      <p class="hint" id="map-hint">These are the real files of this page, measured by your browser. The ones marked Trash can go.</p>
+      <p class="trash"><button type="button" class="btn" id="putback" disabled>Put everything back</button> <span id="trash-size">Trash is empty</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. MacSenses -->
+<section class="scene macsenses" id="macsenses" data-scene="macsenses">
+  <div class="copy">
+    <h2><span translate="no">MacSenses</span> turns a knock into a shortcut</h2>
+    <div>
+      <p>It reads the motion sensor already inside your MacBook. Tap beside the trackpad once, twice or three times and the shortcut you chose runs.</p>
+      <p class="actions"><a class="btn" href="/macsenses/">Get MacSenses</a> <a class="link" href="https://github.com/rafabittt/macsenses">MacSenses source code</a></p>
+      <p class="needs">macOS 14 or later, MacBooks with Apple silicon. Interface in Brazilian Portuguese for now.</p>
+    </div>
+  </div>
+  <div class="deck" id="deck">
+    <canvas class="trace" id="trace" aria-hidden="true"></canvas>
+    <button type="button" class="zone" data-side="left"><span class="zone__name">Knock on the left</span><span class="zone__row" data-n="1"><b>tap</b> the buddy jumps</span><span class="zone__row" data-n="2"><b>tap tap</b> lights off and on</span><span class="zone__row" data-n="3"><b>tap tap tap</b> shake the page</span></button>
+    <div class="trackpad" aria-hidden="true"><span id="tapword"></span></div>
+    <button type="button" class="zone" data-side="right"><span class="zone__name">Knock on the right</span><span class="zone__row" data-n="1"><b>tap</b> next buddy</span><span class="zone__row" data-n="2"><b>tap tap</b> sound on and off</span><span class="zone__row" data-n="3"><b>tap tap tap</b> back to the top</span></button>
+  </div>
+  <p class="feel" id="feel"><button type="button" class="btn">Feel real knocks on this phone</button> <span class="hint">Uses the phone's own motion sensor. The readings stay on this page.</span></p>
+</section>
+
+<!-- 7. Swipeless -->
+<section class="scene swipeless" id="swipeless" data-scene="swipeless">
+  <div class="copy">
+    <h2><span translate="no">Swipeless</span> tidies your iPhone from the Mac</h2>
+    <div>
+      <p>Every page of your Home Screen, side by side on a big screen. Arrange the apps, see how many swipes you save and send the new layout over the USB cable.</p>
+      <p class="actions"><a class="btn" href="/swipeless/en/">Get Swipeless</a> <a class="link" href="https://github.com/rafabittt/swipeless">Swipeless source code</a></p>
+      <p class="needs">Mac with Apple silicon. Interface in Brazilian Portuguese for now.</p>
+    </div>
+  </div>
+  <div class="pages" id="pages"><div class="pages__track"></div></div>
+  <div class="pages__bar">
+    <button type="button" class="btn" id="arrange">Arrange by color</button>
+    <p class="hint" id="swipes" role="status">Five pages. The last app is 4 swipes away.</p>
+  </div>
+</section>
+
+<!-- 8. Retake -->
+<section class="scene retake" id="retake" data-scene="retake">
+  <div class="film" id="film">
+    <div class="film__frame"><canvas width="128" height="72" role="img" aria-label="A short pixel film: the buddy walks along a wall at night, past a fish."></canvas><span class="pin" hidden>1</span></div>
+    <div class="film__controls">
+      <button type="button" class="play" aria-label="Play"></button>
+      <div class="scrub"><input type="range" autocomplete="off" min="0" max="143" value="0" aria-label="Frame"><i class="scrub__mark" style="left:50%"></i></div>
+      <output class="frame" aria-live="off">Frame 0</output>
+      <fieldset class="tabs">
+        <legend class="sr">Version</legend>
+        <label><input type="radio" autocomplete="off" name="cut" value="1" checked><span>Version 1</span></label>
+        <label><input type="radio" autocomplete="off" name="cut" value="2"><span>Version 2</span></label>
+      </fieldset>
+    </div>
+  </div>
+  <div class="copy">
+    <h2><span translate="no">Retake</span> pins the note to the exact frame</h2>
+    <p>Your client opens one link, pauses the video and marks the spot. You or your AI agent read the note, fix the video and publish the next version.</p>
+    <ol class="notes" id="notes">
+      <li><b>Frame 72</b> Walks right past the fish. Can it stop there?</li>
+    </ol>
+    <p class="hint">Press the film to pin a note there, or <button type="button" id="pin-here">pin one to this frame</button>.</p>
+    <p class="actions"><a class="btn" href="/retake/">Get Retake</a> <a class="link" href="https://github.com/rafabittt/retake">Retake source code</a></p>
+    <p class="needs">macOS and Linux.</p>
+  </div>
+</section>
+
+<!-- 9. All seven -->
+<section class="scene all" id="all" data-scene="all">
+  <div class="copy">
+    <h2>All seven apps</h2>
+    <p>Each one is free, MIT-licensed and built in the open on GitHub. Most run fully on your Mac with no account and no analytics. Mac downloads are signed with a Developer ID and notarized.</p>
+  </div>
+  <ul class="list">
+    <li><img src="/assets/icons/lilbuddy.webp" alt="" width="64" height="64" loading="lazy"><div><h3 translate="no"><a href="/lilbuddy/">LilBuddy</a></h3><p>Free, open-source app for MacBooks with a notch: a tiny pixel pet walks around the notch while you work, and hides itself while the Mac is busy.</p></div><p class="needs">macOS 13 or later</p><p class="list__links"><a href="https://github.com/rafabittt/lilbuddy/releases/latest/download/LilBuddy.dmg">Download <span class="sr">LilBuddy</span></a> <a href="https://github.com/rafabittt/lilbuddy">Source <span class="sr">of LilBuddy</span></a> <a href="/lilbuddy/pt/" hreflang="pt-BR"><span lang="pt-BR">Português</span> <span class="sr">page of LilBuddy</span></a></p></li>
+    <li><img src="/assets/icons/tabview.webp" alt="" width="64" height="64" loading="lazy"><div><h3 translate="no"><a href="/tabview/">TabView</a></h3><p>Free, open-source Mac app: hover an app in the Dock to see a preview of each of its windows, then click one to jump to it.</p></div><p class="needs">macOS 14 or later</p><p class="list__links"><a href="https://github.com/rafabittt/tabview/releases/latest/download/TabView.dmg">Download <span class="sr">TabView</span></a> <a href="https://github.com/rafabittt/tabview">Source <span class="sr">of TabView</span></a> <a href="/tabview/pt/" hreflang="pt-BR"><span lang="pt-BR">Português</span> <span class="sr">page of TabView</span></a></p></li>
+    <li><img src="/assets/icons/tectec.webp" alt="" width="64" height="64" loading="lazy"><div><h3 translate="no"><a href="/tectec/en/">TecTec</a></h3><p>Free mechanical-keyboard sounds for the Mac: 13 recorded switches, spatial sound following the Brazilian ABNT2 layout. Open source, a free alternative to Klack.</p></div><p class="needs">macOS 13 or later</p><p class="list__links"><a href="https://github.com/rafabittt/tectec/releases/latest">Download <span class="sr">TecTec</span></a> <a href="https://github.com/rafabittt/tectec">Source <span class="sr">of TecTec</span></a> <a href="/tectec/" hreflang="pt-BR"><span lang="pt-BR">Português</span> <span class="sr">page of TecTec</span></a></p></li>
+    <li><img src="/assets/icons/legroom.webp" alt="" width="64" height="64" loading="lazy"><div><h3 translate="no"><a href="/legroom/">Legroom</a></h3><p>Free, open-source Mac cleaner: see what fills your disk, clean caches safely and fully uninstall apps. Everything goes to the Trash. No subscription, no telemetry.</p></div><p class="needs">macOS 14 or later</p><p class="list__links"><a href="https://github.com/rafabittt/legroom/releases/latest">Download <span class="sr">Legroom</span></a> <a href="https://github.com/rafabittt/legroom">Source <span class="sr">of Legroom</span></a> <a href="/legroom/pt/" hreflang="pt-BR"><span lang="pt-BR">Português</span> <span class="sr">page of Legroom</span></a></p></li>
+    <li><img src="/assets/icons/macsenses.webp" alt="" width="64" height="64" loading="lazy"><div><h3 translate="no"><a href="/macsenses/">MacSenses</a></h3><p>Free, open-source menu bar app for Apple silicon MacBooks: tap the body or the screen, or slide along a trackpad edge, to run shortcuts.</p></div><p class="needs">macOS 14 or later</p><p class="list__links"><a href="https://github.com/rafabittt/macsenses/releases/latest/download/MacSenses.dmg">Download <span class="sr">MacSenses</span></a> <a href="https://github.com/rafabittt/macsenses">Source <span class="sr">of MacSenses</span></a> <a href="/macsenses/pt/" hreflang="pt-BR"><span lang="pt-BR">Português</span> <span class="sr">page of MacSenses</span></a></p></li>
+    <li><img src="/assets/icons/swipeless.webp" alt="" width="64" height="64" loading="lazy"><div><h3 translate="no"><a href="/swipeless/en/">Swipeless</a></h3><p>Free, open-source Mac app to arrange the iPhone Home Screen on a big screen, see how many swipes you save and send the layout over the USB cable.</p></div><p class="needs">macOS (Apple silicon)</p><p class="list__links"><a href="https://github.com/rafabittt/swipeless/releases/latest">Download <span class="sr">Swipeless</span></a> <a href="https://github.com/rafabittt/swipeless">Source <span class="sr">of Swipeless</span></a> <a href="/swipeless/" hreflang="pt-BR"><span lang="pt-BR">Português</span> <span class="sr">page of Swipeless</span></a></p></li>
+    <li><img src="/assets/icons/retake.svg" alt="" width="64" height="64" loading="lazy"><div><h3 translate="no"><a href="/retake/">Retake</a></h3><p>Free, open-source video review: your client marks the exact frame from one link; your AI agent reads the note, fixes the video and replies.</p></div><p class="needs">macOS, Linux</p><p class="list__links"><a href="https://github.com/rafabittt/retake/releases/latest/download/Retake.dmg">Download <span class="sr">Retake</span></a> <a href="https://github.com/rafabittt/retake">Source <span class="sr">of Retake</span></a> <a href="/retake/pt/" hreflang="pt-BR"><span lang="pt-BR">Português</span> <span class="sr">page of Retake</span></a></p></li>
+  </ul>
+  <footer>
+    <p class="footer__motion"><button type="button" class="switch" role="switch" aria-checked="true" data-switch="motion">Motion <i></i></button></p>
+    <p class="footer__links"><a href="/about/">About</a> <a href="/contact/">Contact</a> <a href="/privacy/">Privacy</a> <a href="https://github.com/rafabittt">GitHub</a> <a href="/llms.txt">llms.txt</a></p>
+    <p>Made by <a href="https://github.com/rafabittt">Rafael Bittencourt</a>. All apps are free and MIT-licensed. Not affiliated with MacPaw (CleanMyMac) or Klack; those names only describe what the apps replace. Typeface: Archivo (OFL). Key sounds from TecTec, recorded by Thomas Lai (MIT).</p>
+  </footer>
+</section>
 </main>
-<footer>Made by <a href="https://github.com/rafabittt">Rafael Bittencourt</a> · all apps free and MIT-licensed · <a href="/llms.txt">llms.txt</a><br>Not affiliated with MacPaw (CleanMyMac) or Klack; those names only describe what the apps replace.</footer>
+
+<!-- The Dock: real navigation. Point at an icon to see its three "windows". -->
+<nav class="dock" id="dock" aria-label="Apps">
+  <span class="dock__glass" aria-hidden="true"></span>
+  <ul>
+    <li class="dock__item" data-app="lilbuddy"><a class="dock__app" href="#lilbuddy"><img src="/assets/icons/lilbuddy.webp" alt="LilBuddy" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">LilBuddy</p><ul>
+        <li><a href="#lilbuddy"><svg class="mini" aria-hidden="true"><use href="#m-lilbuddy"/></svg>On this page</a></li>
+        <li><a href="/lilbuddy/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/lilbuddy"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="tabview"><a class="dock__app" href="#tabview"><img src="/assets/icons/tabview.webp" alt="TabView" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">TabView</p><ul>
+        <li><a href="#tabview"><svg class="mini" aria-hidden="true"><use href="#m-tabview"/></svg>On this page</a></li>
+        <li><a href="/tabview/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/tabview"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="tectec"><a class="dock__app" href="#tectec"><img src="/assets/icons/tectec.webp" alt="TecTec" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">TecTec</p><ul>
+        <li><a href="#tectec"><svg class="mini" aria-hidden="true"><use href="#m-tectec"/></svg>On this page</a></li>
+        <li><a href="/tectec/en/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/tectec"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="legroom"><a class="dock__app" href="#legroom"><img src="/assets/icons/legroom.webp" alt="Legroom" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">Legroom</p><ul>
+        <li><a href="#legroom"><svg class="mini" aria-hidden="true"><use href="#m-legroom"/></svg>On this page</a></li>
+        <li><a href="/legroom/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/legroom"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="macsenses"><a class="dock__app" href="#macsenses"><img src="/assets/icons/macsenses.webp" alt="MacSenses" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">MacSenses</p><ul>
+        <li><a href="#macsenses"><svg class="mini" aria-hidden="true"><use href="#m-macsenses"/></svg>On this page</a></li>
+        <li><a href="/macsenses/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/macsenses"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="swipeless"><a class="dock__app" href="#swipeless"><img src="/assets/icons/swipeless.webp" alt="Swipeless" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">Swipeless</p><ul>
+        <li><a href="#swipeless"><svg class="mini" aria-hidden="true"><use href="#m-swipeless"/></svg>On this page</a></li>
+        <li><a href="/swipeless/en/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/swipeless"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="retake"><a class="dock__app" href="#retake"><img src="/assets/icons/retake.svg" alt="Retake" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">Retake</p><ul>
+        <li><a href="#retake"><svg class="mini" aria-hidden="true"><use href="#m-retake"/></svg>On this page</a></li>
+        <li><a href="/retake/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/retake"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+  </ul>
+</nav>
+
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <symbol id="m-lilbuddy" viewBox="0 0 120 76"><path fill="#ffb892" d="M0 0h120v76H0z"/><path fill="#16110f" d="M24 0h72v34a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8z"/><path fill="#fff" opacity=".85" d="M36 12h40v5H36zM36 21h28v5H36z"/><path fill="#1a1721" d="M52 42h16v14H52z"/><path fill="#ff9e6b" d="M54 42h12v12H54z"/></symbol>
+  <symbol id="m-tabview" viewBox="0 0 120 76"><path fill="#3346b0" d="M0 0h120v76H0z"/><rect x="42" y="8" width="46" height="32" rx="4" fill="#93a3ff"/><rect x="28" y="16" width="50" height="34" rx="4" fill="#fff"/><path fill="#16182a" d="M34 26h26v3H34zM34 33h34v3H34zM34 40h20v3H34z"/><rect x="34" y="58" width="52" height="13" rx="5" fill="#fff" opacity=".35"/></symbol>
+  <symbol id="m-tectec" viewBox="0 0 120 76"><path fill="#141413" d="M0 0h120v76H0z"/><path fill="#33332f" d="M4 38h16v14H4zM23 38h16v14H23zM42 38h16v14H42zM61 38h16v14H61zM99 38h16v14H99zM10 56h16v14H10zM29 56h16v14H29zM48 56h16v14H48zM67 56h16v14H67zM86 56h16v14H86z"/><path fill="#ffd43b" d="M80 38h16v14H80zM10 12h52v9H10z"/></symbol>
+  <symbol id="m-legroom" viewBox="0 0 120 76"><path fill="#28cd8f" d="M0 0h120v76H0z"/><path fill="#07130d" d="M44 6h40v38H44zM87 6h27v24H87zM87 33h27v11H87zM44 47h22v23H44zM69 47h20v23H69z"/><path fill="#07130d" d="M8 8h24v6H8zM8 18h26v6H8zM8 28h20v6H8z"/></symbol>
+  <symbol id="m-macsenses" viewBox="0 0 120 76"><path fill="#ffc414" d="M0 0h120v76H0z"/><path fill="#1e1700" d="M10 40h100v36H10z"/><rect x="42" y="50" width="36" height="22" rx="3" fill="#ffc414" opacity=".25"/><path fill="none" stroke="#1e1700" stroke-width="2.5" d="M6 22h40l5-12 6 22 5-10h52"/></symbol>
+  <symbol id="m-swipeless" viewBox="0 0 120 76"><path fill="#ff4d17" d="M0 0h120v76H0z"/><g fill="#17150f"><rect x="14" y="10" width="28" height="56" rx="6"/><rect x="46" y="10" width="28" height="56" rx="6"/><rect x="78" y="10" width="28" height="56" rx="6"/></g><path fill="#ffe1d4" d="M19 17h5v5h-5zM28 17h5v5h-5zM19 26h5v5h-5zM51 17h5v5h-5zM60 35h5v5h-5zM83 26h5v5h-5z"/></symbol>
+  <symbol id="m-retake" viewBox="0 0 120 76"><path fill="#2a62f0" d="M0 0h120v76H0z"/><rect x="10" y="10" width="68" height="42" rx="4" fill="#0c1230"/><path fill="#fff" d="M10 58h68v3H10zM86 14h26v4H86zM86 22h20v4H86z"/><circle cx="54" cy="32" r="7" fill="#ffd43b"/></symbol>
+</svg>
 </body>
 </html>
