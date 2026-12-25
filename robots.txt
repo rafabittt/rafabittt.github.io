@@ -1,11 +1,11 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rafabittt.github.io/sitemap.xml
-Sitemap: https://rafabittt.github.io/legroom/sitemap.xml
-Sitemap: https://rafabittt.github.io/tectec/sitemap.xml
-Sitemap: https://rafabittt.github.io/swipeless/sitemap.xml
-Sitemap: https://rafabittt.github.io/retake/sitemap.xml
-Sitemap: https://rafabittt.github.io/tabview/sitemap.xml
-Sitemap: https://rafabittt.github.io/macsenses/sitemap.xml
-Sitemap: https://rafabittt.github.io/lilbuddy/sitemap.xml
+Sitemap: https://rafabitt.com.br/sitemap.xml
+Sitemap: https://rafabitt.com.br/legroom/sitemap.xml
+Sitemap: https://rafabitt.com.br/tectec/sitemap.xml
+Sitemap: https://rafabitt.com.br/swipeless/sitemap.xml
+Sitemap: https://rafabitt.com.br/retake/sitemap.xml
+Sitemap: https://rafabitt.com.br/tabview/sitemap.xml
+Sitemap: https://rafabitt.com.br/macsenses/sitemap.xml
+Sitemap: https://rafabitt.com.br/lilbuddy/sitemap.xml
