@@ -42,6 +42,7 @@ const G = 2600; // page pixels per second squared
 export const buddy = {
   x: 0, y: 0, angle: 0, dir: 1, px: 6, vy: 0, lift: 0, walked: 0,
   frame: 1, shut: false, asleep: false, hidden: false, perch: null, leap: null,
+  blind: 'blind' in document.body.dataset, // on the Privacy page it keeps its eyes shut and ignores the pointer
 };
 
 let el, ctx, drawn = '';
@@ -82,7 +83,7 @@ export function goTo(scene, instant = false) {
   const end = next.start(buddy);
   if (instant || !state.motion) {
     // Still version: the buddy is simply there, facing you.
-    Object.assign(buddy, { angle: 0, px: next.px(), leap: null, frame: 1 }, end);
+    Object.assign(buddy, { angle: 0, px: next.px(), leap: null, frame: 1, shut: buddy.blind }, end);
     buddy.hidden = !!next.inside;
     next.still?.(buddy);
     paint();
@@ -115,7 +116,7 @@ function live(dt, now) {
     if (l.t === 1) { b.leap = null; b.y = end.y; p.land?.(b); if (p.inside) b.hidden = true; }
   } else p.tick(b, dt, now);
   const beat = now % 3400;
-  b.shut = beat < 130;
+  b.shut = b.blind || beat < 130;
   paint();
 }
 
@@ -173,7 +174,7 @@ export function ledge({ px, edge, speed = 70, onStep, still }) {
       b.y = e.y; b.angle = 0;
       b.x = clamp(b.x, e.x0, e.x1);
       if (to !== null) to = clamp(to, e.x0, e.x1); // the edge may have moved since
-      const near = now - pointer.at < 2500 && Math.abs(pointer.y - e.y) < 260 && pointer.x > e.x0 - 80 && pointer.x < e.x1 + 80;
+      const near = !b.blind && now - pointer.at < 2500 && Math.abs(pointer.y - e.y) < 260 && pointer.x > e.x0 - 80 && pointer.x < e.x1 + 80;
       if (near) to = clamp(pointer.x, e.x0, e.x1);
       else if (to === null || (Math.abs(to - b.x) < 6 && (rest -= dt) <= 0)) { to = lerp(e.x0, e.x1, Math.random()); rest = 0.8 + Math.random() * 1.6; }
       const d = to - b.x;

@@ -21,16 +21,104 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
-<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
-<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#ff4d17">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/home/home.css">
+<link rel="stylesheet" href="/assets/home/page.css">
+<script>(r=>{r.classList.add('js');try{const k=JSON.parse(sessionStorage.getItem('switches'))||{};for(const n in k)r.dataset[n]=k[n]?'on':'off'}catch{}})(document.documentElement)</script>
+<script type="module" src="/assets/home/home.js"></script>
+<link rel="modulepreload" href="/assets/home/core.js">
+<link rel="modulepreload" href="/assets/home/buddy.js">
+<link rel="modulepreload" href="/assets/home/knock.js">
+<link rel="modulepreload" href="/assets/home/headline.js">
+<link rel="modulepreload" href="/assets/home/dock.js">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://rafabitt.com.br/#person", "name": "Rafael Bittencourt", "alternateName": "rafabittt", "url": "https://rafabitt.com.br/", "sameAs": ["https://github.com/rafabittt", "https://x.com/rafabitttt"], "jobTitle": "Independent Mac app developer"}</script>
 </head>
-<body>
-<header><nav><a href="/">Apps</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="https://github.com/rafabittt">GitHub</a></nav></header>
-<main>
-<h1>Page not found</h1><p>This address does not exist. Try the <a href="/">list of apps</a>, the <a href="/sitemap.xml">sitemap</a> or <a href="/llms.txt">llms.txt</a>.</p>
+<body data-scene="top">
+<a class="skip" href="#main">Skip to the text</a>
+
+<header class="menubar">
+  <nav class="menubar__links" aria-label="Site">
+    <a class="menubar__brand" href="/"><span translate="no">rafabittt</span> <span class="sr">apps, home page</span></a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="https://github.com/rafabittt">GitHub</a>
+  </nav>
+  <div class="menubar__switches" hidden>
+    <button type="button" class="switch" role="switch" aria-checked="false" data-switch="sound"><span>Sound</span><i></i></button>
+    <button type="button" class="switch" role="switch" aria-checked="true" data-switch="motion"><span>Motion</span><i></i></button>
+    <button type="button" class="switch" role="switch" aria-checked="true" data-switch="lights"><span>Lights</span><i></i></button>
+  </div>
+</header>
+<div class="notch" id="notch"><p id="say" role="status"></p></div>
+
+<main id="main">
+
+<section class="scene hero page orange" id="top" data-scene="top" style="--fit:min(17.6vw,25svh);--fit-m:28vw">
+  <i id="top-mark" aria-hidden="true"></i>
+  <h1 class="headline" id="headline">Page <br class="narrow">not <br>found</h1>
+  <div class="hero__foot">
+    <p class="statement">This address does not exist. Try the <a href="/">list of apps</a>, the <a href="/sitemap.xml">sitemap</a> or <a href="/llms.txt">llms.txt</a>.</p>
+    <p class="actions"><a class="btn" href="/#all">See all seven apps</a></p>
+  </div>
+</section>
+
+<section class="scene end night" data-scene="lost">
+  <footer>
+    <p class="footer__motion"><button type="button" class="switch" role="switch" aria-checked="true" data-switch="motion">Motion <i></i></button></p>
+    <p class="footer__links"><a href="/">Apps</a> <a href="/about/">About</a> <a href="/contact/">Contact</a> <a href="/privacy/">Privacy</a> <a href="https://github.com/rafabittt">GitHub</a> <a href="/llms.txt">llms.txt</a></p>
+    <p>Made by <a href="https://github.com/rafabittt">Rafael Bittencourt</a>. All apps are free and MIT-licensed. Typeface: Archivo (OFL). Key sounds from TecTec, recorded by Thomas Lai (MIT).</p>
+  </footer>
+</section>
 </main>
-<footer>Made by <a href="https://github.com/rafabittt">Rafael Bittencourt</a> · all apps free and MIT-licensed · <a href="/llms.txt">llms.txt</a></footer>
+
+<nav class="dock" id="dock" aria-label="Apps">
+  <span class="dock__glass" aria-hidden="true"></span>
+  <ul>
+    <li class="dock__item" data-app="lilbuddy"><a class="dock__app" href="/lilbuddy/"><img src="/assets/icons/lilbuddy.webp" alt="LilBuddy" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">LilBuddy</p><ul>
+        <li><a href="/#lilbuddy"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-lilbuddy"/></svg>Try it here</a></li>
+        <li><a href="/lilbuddy/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/lilbuddy"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="tabview"><a class="dock__app" href="/tabview/"><img src="/assets/icons/tabview.webp" alt="TabView" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">TabView</p><ul>
+        <li><a href="/#tabview"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-tabview"/></svg>Try it here</a></li>
+        <li><a href="/tabview/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/tabview"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="tectec"><a class="dock__app" href="/tectec/en/"><img src="/assets/icons/tectec.webp" alt="TecTec" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">TecTec</p><ul>
+        <li><a href="/#tectec"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-tectec"/></svg>Try it here</a></li>
+        <li><a href="/tectec/en/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/tectec"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="legroom"><a class="dock__app" href="/legroom/"><img src="/assets/icons/legroom.webp" alt="Legroom" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">Legroom</p><ul>
+        <li><a href="/#legroom"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-legroom"/></svg>Try it here</a></li>
+        <li><a href="/legroom/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/legroom"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="macsenses"><a class="dock__app" href="/macsenses/"><img src="/assets/icons/macsenses.webp" alt="MacSenses" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">MacSenses</p><ul>
+        <li><a href="/#macsenses"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-macsenses"/></svg>Try it here</a></li>
+        <li><a href="/macsenses/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/macsenses"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="swipeless"><a class="dock__app" href="/swipeless/en/"><img src="/assets/icons/swipeless.webp" alt="Swipeless" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">Swipeless</p><ul>
+        <li><a href="/#swipeless"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-swipeless"/></svg>Try it here</a></li>
+        <li><a href="/swipeless/en/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/swipeless"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="retake"><a class="dock__app" href="/retake/"><img src="/assets/icons/retake.svg" alt="Retake" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">Retake</p><ul>
+        <li><a href="/#retake"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-retake"/></svg>Try it here</a></li>
+        <li><a href="/retake/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/retake"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+  </ul>
+</nav>
 </body>
 </html>

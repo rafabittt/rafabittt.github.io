@@ -6,7 +6,10 @@ import { knock, waves, waveRadius } from './knock.js';
 
 const ASCENT = 0.878, DESCENT = 0.21;
 // Height of each glyph above the baseline in em, measured in the font file
-const TALL = { F: 0.688, M: 0.688, f: 0.736, '-': 0.351, ',': 0.183, u: 0.528, y: 0.528 };
+const TALL = {
+  F: 0.688, M: 0.688, f: 0.736, '-': 0.351, ',': 0.183, u: 0.528, y: 0.528,
+  A: 0.687, C: 0.699, P: 0.687, b: 0.724, d: 0.724, g: 0.624, i: 0.724, t: 0.685, v: 0.527, // the other pages
+};
 const G = 2600;
 
 export function mountHeadline() {
@@ -118,10 +121,10 @@ export function mountHeadline() {
       run(settle);
     },
     leave() { release(); air = false; },
-    still(b) { const l = letters.find(q => q.ch === 'p'); b.x = l.cx; b.y = l.top; },
+    still(b) { const l = letters.find(q => q.ch === 'p') ?? letters.at(-1); b.x = l.cx; b.y = l.top; },
     tick(b, dt, now) {
       b.angle = 0;
-      const live = now - pointer.at < 6000 && pointer.y < box(h1).y + box(h1).h + 40;
+      const live = !b.blind && now - pointer.at < 6000 && pointer.y < box(h1).y + box(h1).h + 40;
       if (live) {
         to = pointer.x;
         if (!air) {
@@ -175,7 +178,7 @@ export function mountHeadline() {
     if (!state.motion || scrollY > innerHeight * 0.5) return goTo(state.scene, true);
     goTo('top-intro', true);
     let gone = false;
-    const go = () => { if (!gone && state.scene === 'top') goTo('top'); gone = true; };
+    const go = () => { if (!gone && buddy.perch === intro) goTo(state.scene); gone = true; };
     const timer = setTimeout(go, 1500);
     addEventListener('pointermove', () => { clearTimeout(timer); setTimeout(go, 350); }, { once: true });
   }

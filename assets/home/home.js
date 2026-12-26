@@ -1,6 +1,6 @@
 // Starts the page. The first screen loads now; each app's scene loads when the browser is free or when it gets close.
 
-import { $, $$, state, on, emit, set, toggle, say } from './core.js';
+import { $, $$, state, on, emit, set, toggle, keep, kept, say } from './core.js';
 import { mountBuddy, goTo, pickBuddy } from './buddy.js';
 import { mountKnock } from './knock.js';
 import { mountHeadline } from './headline.js';
@@ -13,8 +13,11 @@ for (const b of $$('[data-switch]')) {
   b.setAttribute('aria-checked', state[b.dataset.switch]);
   b.addEventListener('click', () => toggle(b.dataset.switch));
 }
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => set('lights', !e.matches));
-matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', e => set('motion', !e.matches));
+const follow = (name, query) => matchMedia(query).addEventListener('change', e => { keep(name); set(name, !e.matches); });
+follow('lights', '(prefers-color-scheme: dark)');
+follow('motion', '(prefers-reduced-motion: reduce)');
+// Back and forward can show a page as it was left: bring it up to date
+addEventListener('pageshow', e => { if (e.persisted) for (const [name, value] of Object.entries(kept())) if (state[name] !== value) set(name, value); });
 
 // ---- which buddy
 const radios = $$('input[name=buddy]');
