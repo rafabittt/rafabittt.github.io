@@ -8,12 +8,19 @@ export const lerp = (a, b, t) => a + (b - a) * t;
 const prefers = q => matchMedia(q).matches;
 export const isPhone = () => prefers('(max-width:820px)');
 
+// Motion and Lights follow the system. A choice made with the switches stays for the other pages,
+// only in this tab and only until it closes. The small script in each <head> reads it before the first paint.
+const KEPT = 'switches';
+export function kept() { try { return JSON.parse(sessionStorage.getItem(KEPT)) ?? {}; } catch { return {}; } }
+export function keep(name, value) { try { sessionStorage.setItem(KEPT, JSON.stringify({ ...kept(), [name]: value })); } catch { /* storage is blocked: the choice lasts for this page */ } }
+
 export const state = {
   buddy: 'cat',
   scene: 'top',
   sound: false,
   motion: !prefers('(prefers-reduced-motion: reduce)'),
   lights: !prefers('(prefers-color-scheme: dark)'),
+  ...kept(),
 };
 
 // ---- events
@@ -83,6 +90,7 @@ export function set(name, value) {
 }
 export function toggle(name) {
   set(name, !state[name]);
+  if (name !== 'sound') keep(name, state[name]);
   const word = { sound: 'Sound', motion: 'Motion', lights: 'Lights' }[name];
   say(`${word} ${state[name] ? 'on' : 'off'}`);
 }

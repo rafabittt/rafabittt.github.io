@@ -1,0 +1,98 @@
+/* About, Contact, Privacy and 404. Loaded after home.css and built from its parts:
+   the same scenes, keys, notch and Dock, with room to read. */
+
+.peach{--ground:light-dark(#ffb892,#3d1d0e);--ink:light-dark(#2a1205,#ffd9c4)}
+.indigo{--ground:light-dark(#3346b0,#141b48);--ink:light-dark(#fff,#dfe4ff)}
+.coal{--ground:light-dark(#141413,#0a0a09);--ink:#f7f6f0}
+.paper{--ground:light-dark(#f7f6f0,#262623);--ink:light-dark(#141413,#f7f6f0)}
+.green{--ground:light-dark(#28cd8f,#06291c);--ink:light-dark(#04170e,#b8f3da)}
+.yellow{--ground:light-dark(#ffc414,#2c2100);--ink:light-dark(#1e1700,#ffdf80)}
+.orange{--ground:light-dark(#ff4d17,#421405);--ink:light-dark(#17100c,#ffd9cc)}
+.blue{--ground:light-dark(#2a62f0,#0c1f57);--ink:light-dark(#fff,#dbe5ff)}
+.sea{--ground:light-dark(#17a9c0,#062b35);--ink:light-dark(#03212a,#c3f0f8)}
+.night{--ground:var(--night);--ink:#d4f3f9}
+@supports not (color:light-dark(#000,#fff)){
+  .peach{--ground:#ffb892;--ink:#2a1205}.indigo{--ground:#3346b0;--ink:#fff}.coal{--ground:#141413}.paper{--ground:#f7f6f0;--ink:#141413}
+  .green{--ground:#28cd8f;--ink:#04170e}.yellow{--ground:#ffc414;--ink:#1e1700}.orange{--ground:#ff4d17;--ink:#17100c}.blue{--ground:#2a62f0;--ink:#fff}.sea{--ground:#17a9c0;--ink:#03212a}
+}
+:is(body[data-scene=read],body[data-scene=issues],body[data-scene=lost]) .buddy{filter:drop-shadow(5px 0 0 #fff1e6) drop-shadow(-5px 0 0 #fff1e6) drop-shadow(0 5px 0 #fff1e6) drop-shadow(0 -5px 0 #fff1e6)}
+
+.menubar__links a[aria-current=page]{background:color-mix(in srgb,currentColor 15%,transparent)}
+
+/* A short page still ends in the color of its last part */
+main{display:flex;flex-direction:column;min-height:100svh}
+main>:last-child{flex:1 0 auto}
+
+/* ---------- The title: one word, as wide as the page, and the buddy walks on it ---------- */
+/* Always past the middle of the window: that is how the buddy knows it is on the first screen */
+.page{height:auto;min-height:60svh;max-height:none;padding-bottom:176px}
+.page .headline{margin-top:clamp(84px,11svh,112px);font-size:min(var(--fit),39svh)}
+.statement{max-width:37em;font-size:clamp(1.3125rem,2vw,1.8125rem);font-weight:500;line-height:1.4;letter-spacing:-.008em;text-wrap:pretty}
+.page .hero__foot{margin-top:clamp(20px,3.4svh,36px)}
+
+/* In the About text, each annoyance carries the icon of the app that takes care of it */
+.itch{text-decoration-thickness:.07em}
+.itch img{display:inline-block;width:1.4em;height:1.4em;margin:-.3em .16em -.3em 0;vertical-align:-.06em}
+.itch__start{white-space:nowrap}
+
+/* ---------- Reading ---------- */
+.read,.issues{min-height:0}
+.read{padding-top:148px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px clamp(32px,6vw,96px);padding:30px 0 124px;border-top:2px solid color-mix(in srgb,var(--ink) 34%,var(--ground))}
+.row h2{font-size:clamp(2rem,3.7vw,3.5rem);line-height:1}
+.row p,.issues .copy p{font-size:1.25rem;line-height:1.55;max-width:34em;text-wrap:pretty}
+.row div p+p{margin-top:1em}
+.row--pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.row--pair p{font-size:clamp(1.25rem,1.55vw,1.4375rem);line-height:1.5}
+.row:has(+footer){padding-bottom:96px}
+
+/* ---------- Seven keys, one per repository ---------- */
+.issues .copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px clamp(32px,6vw,96px);align-items:end;padding-top:56px}
+.caps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:20px 14px;margin:136px 0 72px}
+.caps li{grid-column:span 2;display:grid}
+.caps li:nth-child(5){grid-column:2/span 2}
+.cap{
+  --side:color-mix(in srgb,var(--ground) 62%,#000);
+  display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:158px;padding:18px 20px;border-radius:18px;
+  background:var(--ground);color:var(--ink);text-decoration:none;font-size:1.25rem;font-weight:550;line-height:1.15;
+  box-shadow:0 8px 0 var(--side);transition:transform .14s var(--out),box-shadow .14s var(--out),background-color .5s var(--out),color .5s var(--out);
+}
+.cap b{font-weight:800;font-stretch:112%;letter-spacing:-.02em}
+.cap img{width:52px;height:52px}
+.cap:is(.is-down,:active){transform:translateY(6px);box-shadow:0 2px 0 var(--side)}
+.cap:focus-visible{outline-color:#fff;border-radius:18px}
+@media (hover:hover) and (pointer:fine){.cap:hover:not(.is-down,:active){transform:translateY(3px);box-shadow:0 5px 0 var(--side)}}
+
+/* ---------- 404: the buddy knocks a letter off and stands in for it ---------- */
+.headline .l.is-gone{visibility:hidden}
+.fallen{position:absolute;left:0;top:0;z-index:2;line-height:1;pointer-events:none;transform-origin:50% 56.5%;font-family:Archivo,sans-serif;font-weight:800;font-kerning:none}
+.end{min-height:0;padding-top:72px}
+
+@media (max-width:1100px){.cap b{display:block}}
+@media (max-width:820px){
+  /* The way back sits where the home page keeps the Sound switch */
+  .menubar__links{display:flex;position:absolute;inset:0 50% 0 0;align-items:center;margin:0;padding-left:8px}
+  .menubar__links a:not(.menubar__brand){display:none}
+  .menubar a.menubar__brand{display:flex;align-items:center;height:44px;font-size:.875rem}
+  .menubar__brand::before{content:"";width:8px;height:8px;margin:0 5px 0 2px;border:solid currentColor;border-width:0 0 2.5px 2.5px;transform:rotate(45deg)}
+  .menubar__switches{left:50%;justify-content:flex-end}
+  .menubar__links::before,.menubar__switches::before{inset:0;border-radius:0;box-shadow:inset 0 -1px 0 light-dark(rgba(255,255,255,.5),rgba(255,255,255,.14))}
+  .menubar .switch[data-switch=sound]{display:none}
+
+  .page{padding-bottom:120px}
+  .page .headline{font-size:min(var(--fit-m),24svh);margin-top:0;padding-top:88px}
+  .read{padding-top:108px}
+  .row,.row--pair,.issues .copy{grid-template-columns:minmax(0,1fr)}
+  .row{padding:22px 0 84px;gap:14px}
+  .row--pair{gap:24px}
+  .row h2{font-size:clamp(2rem,9.4vw,3.25rem)}
+  .row p,.row--pair p,.issues .copy p{font-size:1.125rem;line-height:1.55}
+  .issues .copy{padding-top:16px}
+  .caps{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px;margin:92px 0 64px}
+  .caps li,.caps li:nth-child(5){grid-column:auto}
+  .caps li:last-child{grid-column:1/-1}
+  .cap{min-height:122px;padding:14px 16px;font-size:1.0625rem;border-radius:16px}
+  .caps li:last-child .cap{min-height:0;flex-direction:row;align-items:center;justify-content:flex-start;gap:14px}
+  .caps li:last-child b{display:inline}
+  .cap img{width:44px;height:44px}
+}

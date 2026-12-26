@@ -20,23 +20,119 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
-<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
-<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#28cd8f">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/home/home.css">
+<link rel="stylesheet" href="/assets/home/page.css">
+<script>(r=>{r.classList.add('js');try{const k=JSON.parse(sessionStorage.getItem('switches'))||{};for(const n in k)r.dataset[n]=k[n]?'on':'off'}catch{}})(document.documentElement)</script>
+<script type="module" src="/assets/home/home.js"></script>
+<link rel="modulepreload" href="/assets/home/core.js">
+<link rel="modulepreload" href="/assets/home/buddy.js">
+<link rel="modulepreload" href="/assets/home/knock.js">
+<link rel="modulepreload" href="/assets/home/headline.js">
+<link rel="modulepreload" href="/assets/home/dock.js">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://rafabitt.com.br/#person", "name": "Rafael Bittencourt", "alternateName": "rafabittt", "url": "https://rafabitt.com.br/", "sameAs": ["https://github.com/rafabittt", "https://x.com/rafabitttt"], "jobTitle": "Independent Mac app developer"}</script>
 </head>
-<body>
-<header><nav><a href="/">Apps</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/" aria-current="page">Privacy</a><a href="https://github.com/rafabittt">GitHub</a></nav></header>
-<main>
-<h1>Privacy</h1>
-<p>This page covers the websites at rafabitt.com.br, including the pages of each app.</p>
-<h2>The websites</h2>
-<p>The sites are static pages hosted on GitHub Pages. They have no analytics, no advertising, no cookies of their own and no sign-up forms. The pages ask the public GitHub API for the latest release so the version number and download size stay current; that request goes from your browser straight to GitHub. GitHub, as the host, may keep standard server logs such as IP addresses; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
-<h2>The apps</h2>
-<p>Each app explains what it does with data in its own README on GitHub, and the source code is public so anyone can check it. In short, the Mac apps work on your Mac, need no account and include no analytics. Their usual network request is the check for updates, which reads a file from GitHub. Some apps have a feature that goes online only when you use it, and its README says so. Retake runs on your own computer and only shares a review link when you choose to share one.</p>
-<h2>Questions</h2>
-<p>Open an issue in the app's GitHub repository, listed on the <a href="/about/">About</a> page.</p>
+<body data-scene="top" data-blind>
+<a class="skip" href="#main">Skip to the text</a>
+
+<header class="menubar">
+  <nav class="menubar__links" aria-label="Site">
+    <a class="menubar__brand" href="/"><span translate="no">rafabittt</span> <span class="sr">apps, home page</span></a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <a href="/privacy/" aria-current="page">Privacy</a>
+    <a href="https://github.com/rafabittt">GitHub</a>
+  </nav>
+  <div class="menubar__switches" hidden>
+    <button type="button" class="switch" role="switch" aria-checked="false" data-switch="sound"><span>Sound</span><i></i></button>
+    <button type="button" class="switch" role="switch" aria-checked="true" data-switch="motion"><span>Motion</span><i></i></button>
+    <button type="button" class="switch" role="switch" aria-checked="true" data-switch="lights"><span>Lights</span><i></i></button>
+  </div>
+</header>
+<div class="notch" id="notch"><p id="say" role="status"></p></div>
+
+<main id="main">
+
+<section class="scene hero page green" id="top" data-scene="top" style="--fit:21.3vw;--fit-m:24.5vw">
+  <i id="top-mark" aria-hidden="true"></i>
+  <h1 class="headline" id="headline">Privacy</h1>
+  <div class="hero__foot">
+    <p class="statement">This page covers the websites at rafabitt.com.br, including the pages of each app.</p>
+  </div>
+</section>
+
+<section class="scene read night" data-scene="read">
+  <div class="row">
+    <h2>The websites</h2>
+    <div>
+      <p>The sites are static pages hosted on GitHub Pages. They have no analytics, no advertising, no cookies of their own and no sign-up forms. The pages of each app ask the public GitHub API about that app and its latest release, so details like the version number and download size stay current; that request goes from your browser straight to GitHub. The home page, About, Contact and this page do not make that request. GitHub, as the host, may keep standard server logs such as IP addresses; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      <p>On a phone, the home page can use the phone's motion sensor to feel knocks. It reads the sensor only after you tap the button for that in the MacSenses part, and the readings stay on the page.</p>
+      <p>If you change the Motion or Lights switch, your choice is kept in that browser tab until you close it, so the home page, About, Contact and this page all follow it. It is not a cookie and it is not sent to anyone.</p>
+    </div>
+  </div>
+  <div class="row">
+    <h2>The apps</h2>
+    <p>Each app explains what it does with data in its own README on GitHub, and the source code is public so anyone can check it. In short, the Mac apps work on your Mac, need no account and include no analytics. Their usual network request is the check for updates, which reads a file from GitHub. Some apps have a feature that goes online only when you use it, and its README says so. Retake runs on your own computer and only shares a review link when you choose to share one.</p>
+  </div>
+  <div class="row">
+    <h2>Questions</h2>
+    <p>Open an issue in the app's GitHub repository, listed on the <a href="/about/">About</a> page.</p>
+  </div>
+  <footer>
+    <p class="footer__motion"><button type="button" class="switch" role="switch" aria-checked="true" data-switch="motion">Motion <i></i></button></p>
+    <p class="footer__links"><a href="/">Apps</a> <a href="/about/">About</a> <a href="/contact/">Contact</a> <a href="/privacy/">Privacy</a> <a href="https://github.com/rafabittt">GitHub</a> <a href="/llms.txt">llms.txt</a></p>
+    <p>Made by <a href="https://github.com/rafabittt">Rafael Bittencourt</a>. All apps are free and MIT-licensed. Typeface: Archivo (OFL). Key sounds from TecTec, recorded by Thomas Lai (MIT).</p>
+  </footer>
+</section>
 </main>
-<footer>Made by <a href="https://github.com/rafabittt">Rafael Bittencourt</a> · all apps free and MIT-licensed · <a href="/llms.txt">llms.txt</a></footer>
+
+<nav class="dock" id="dock" aria-label="Apps">
+  <span class="dock__glass" aria-hidden="true"></span>
+  <ul>
+    <li class="dock__item" data-app="lilbuddy"><a class="dock__app" href="/lilbuddy/"><img src="/assets/icons/lilbuddy.webp" alt="LilBuddy" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">LilBuddy</p><ul>
+        <li><a href="/#lilbuddy"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-lilbuddy"/></svg>Try it here</a></li>
+        <li><a href="/lilbuddy/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/lilbuddy"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="tabview"><a class="dock__app" href="/tabview/"><img src="/assets/icons/tabview.webp" alt="TabView" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">TabView</p><ul>
+        <li><a href="/#tabview"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-tabview"/></svg>Try it here</a></li>
+        <li><a href="/tabview/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/tabview"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="tectec"><a class="dock__app" href="/tectec/en/"><img src="/assets/icons/tectec.webp" alt="TecTec" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">TecTec</p><ul>
+        <li><a href="/#tectec"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-tectec"/></svg>Try it here</a></li>
+        <li><a href="/tectec/en/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/tectec"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="legroom"><a class="dock__app" href="/legroom/"><img src="/assets/icons/legroom.webp" alt="Legroom" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">Legroom</p><ul>
+        <li><a href="/#legroom"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-legroom"/></svg>Try it here</a></li>
+        <li><a href="/legroom/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/legroom"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="macsenses"><a class="dock__app" href="/macsenses/"><img src="/assets/icons/macsenses.webp" alt="MacSenses" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">MacSenses</p><ul>
+        <li><a href="/#macsenses"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-macsenses"/></svg>Try it here</a></li>
+        <li><a href="/macsenses/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/macsenses"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="swipeless"><a class="dock__app" href="/swipeless/en/"><img src="/assets/icons/swipeless.webp" alt="Swipeless" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">Swipeless</p><ul>
+        <li><a href="/#swipeless"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-swipeless"/></svg>Try it here</a></li>
+        <li><a href="/swipeless/en/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/swipeless"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+    <li class="dock__item" data-app="retake"><a class="dock__app" href="/retake/"><img src="/assets/icons/retake.svg" alt="Retake" width="64" height="64"></a>
+      <div class="dock__panel"><p translate="no">Retake</p><ul>
+        <li><a href="/#retake"><svg class="mini" aria-hidden="true"><use href="/assets/home/minis.svg#m-retake"/></svg>Try it here</a></li>
+        <li><a href="/retake/"><span class="mini mini--site" aria-hidden="true"></span>Website</a></li>
+        <li><a href="https://github.com/rafabittt/retake"><span class="mini mini--code" aria-hidden="true"></span>Source code</a></li>
+      </ul></div></li>
+  </ul>
+</nav>
 </body>
 </html>
